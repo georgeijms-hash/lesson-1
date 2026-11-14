@@ -1,4 +1,4 @@
-print("MY DALIY ROUTINE")
+print("MY DAILY ROUTINE")
 print("I wake up at 6")
 print("I go to school at 7")
 print("I come back at 3 ")
