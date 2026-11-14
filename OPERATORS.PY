@@ -12,7 +12,6 @@ print("earning",earning)
 bag=total//25
 leftover=total%25
 print("bag,leftover",bag,leftover)
- year",totaprintastyr=500("better than lastl>lastyr)
 print("equal to lastyear",total==lastyr)
 print("atleast last year",total>=lastyr)
 total+=30
