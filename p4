@@ -1,8 +1,10 @@
 team1=70
 team2=80
 team3=90
-total=team1+team2+team3
-average=total/3
+team4=70
+team5=50
+total=team1+team2+team3+team4+team5
+average=total/5
 print("total",total)
 print("average",average)
 max_point=100
