@@ -1,0 +1,19 @@
+age=int(input("how old are you? "))
+can_swim=(input("can you swim 25m? (yes /no) "))
+adult_here=(input("is an adult with you? (yes /no) "))
+print()
+print("entry decision")
+print("_*_"*30)
+if age<  5:
+    print("age group : toddler")
+elif age < 12:
+    print("age group :child ")
+elif age < 18:
+    print("age group : teen")
+else:
+    print("age group :adult")
+if can_swim=="yes" and adult_here=="yes":
+    print("deep pool :allowed you can swim and an adult is with you")   
+if age < 13 or can_swim=="no":
+    print("shallow pool :allowed you can only use the shallow pool")
+print("than you")
