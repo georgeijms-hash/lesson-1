@@ -1,0 +1,17 @@
+
+CAMERA= 4 #001
+MICROPHONE = 3  #1110
+STORAGE = 5 # 0100
+approved_apps = ["coding app", "math app", "reading app"]
+restricted_apps = ["gaming app", "shopping app", "social media app"]
+requested_app = input("Enter the app you want to access: ") 
+print("Identity Operator Check")
+student_age = 12 
+print("\n Membership Operator Check")
+print(" App Permission Settings ")
+student_permissions = 1  
+print("Permission bits:", bin(student_permissions))
+print("\n Bit Shift Demonstration")
+print("Camera bit:", bin(CAMERA))
+print("Storage bit:", bin(STORAGE))
+print("\n Final Access Result ")
