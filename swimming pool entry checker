@@ -16,4 +16,4 @@ if can_swim=="yes" and adult_here=="yes":
     print("deep pool :allowed you can swim and an adult is with you")   
 if age < 13 or can_swim=="no":
     print("shallow pool :allowed you can only use the shallow pool")
-print("than you")
+print("thank you")
