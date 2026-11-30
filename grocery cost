@@ -1,0 +1,17 @@
+print(" GROCERY COST")
+
+
+rice_price = 15         
+milk_price = 5           
+fruit_price = 20            
+number_of_baskets = 3   
+family_members = 5         
+cost_per_person = 2   
+weekly_average = 72    
+store_a_average = 75   
+store_b_average = 79      
+store_c_average = 80.5     
+print("\n SUMMARY")                                   
+print("Cost per person this week:", cost_per_person)        
+print("Weekly average           :", weekly_average)         
+print("Store A average          :", store_a_average)         
