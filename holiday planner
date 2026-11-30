@@ -1,0 +1,54 @@
+
+print("Welcome to Holiday Planner") 
+print("Step 1: Pick your holiday ")
+print("  1 - summer Holiday")
+print("  2 - Winter Holiday")
+print()
+ 
+choice = int(input("Enter 1 or 2: "))
+print()
+ 
+if choice == 1:
+    print("Step 2: pick your summer activity")   
+    print("  1 - Swimming class")
+    print("  2 - fotball class")
+    print()
+    summer_activity = int(input("Enter 1 or 2: "))
+    print()
+ 
+    if summer_activity == 1:
+        print("You picked  : Swimming class")
+        print("Best time   : enening")
+        print("Remember    : Carry a towel and water")
+    else:
+        print("You picked  : fotball class")
+        print("Best time   : Evening")
+        print("Remember    : Carry a shoes and water")
+ 
+elif choice == 2:
+    print("Step 2: Pick your winter activity")
+    print("  1 - Sledding")
+    print("  2 - Ice Skating")
+    print()
+ 
+    winter_activity = int(input("Enter 1 or 2: "))
+    print()
+ 
+    if winter_activity == 1:
+        print("You picked  : Sledding")
+        print("Best for    : Fun and excitement")
+        print("Remember    : Wear comfortable shoes")
+    else:
+        print("You picked  : Ice Skating")
+        print("Best for    : Gliding on ice")
+        print("Remember    : Wear warm clothes and ice skates")
+ 
+else:
+    print("That was not a valid choice.")
+    print("Please enter 1 for Beach Holiday or 2 for Mountain Holiday.")
+ 
+print()
+print("====================================")
+print("   Your holiday plan is ready!      ")
+print("   Enjoy your trip!                 ")
+print("====================================")
