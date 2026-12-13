@@ -1,5 +1,0 @@
-print ("member number",member_number,"->type:"type(member_number))
-Name(0:3)give first 3 letter
-club(-1:0)give last letter
-str(member_nuber)
-print("member:"+name)
